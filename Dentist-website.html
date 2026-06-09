@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smile Dental Clinic & Implant Center | Best Dentist in Gujarat</title>
+<meta name="description" content="Dr. Xyzesh S. Patel – MDS specialist in Dental Implants, Clear Aligners, Cosmetic Dentistry & more. Naranpura, Ahmedabad. Book appointment today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#0B7B6E;
+  --teal-dark:#085048;
+  --teal-light:#E8F8F5;
+  --teal-mid:#1D9E75;
+  --orange:#FF6B35;
+  --orange-dark:#e05520;
+  --text:#1a2e2a;
+  --text-muted:#5a7068;
+  --white:#fff;
+  --bg:#f7faf9;
+  --border:#d4ece7;
+  --shadow:0 4px 24px rgba(11,123,110,0.10);
+  --shadow-lg:0 12px 48px rgba(11,123,110,0.15);
+  --radius:12px;
+  --radius-lg:20px;
+  --font-display:'Playfair Display',serif;
+  --font-body:'DM Sans',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);color:var(--text);background:var(--white);overflow-x:hidden}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:#f0f0f0}
+::-webkit-scrollbar-thumb{background:var(--teal);border-radius:3px}
+
+/* ── TOP BAR ── */
+.topbar{background:var(--teal-dark);color:#b2e4dc;font-size:13px;padding:7px 0;font-weight:300}
+.topbar-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px}
+.topbar a{color:#b2e4dc;text-decoration:none;transition:color .2s}
+.topbar a:hover{color:#fff}
+.topbar-links{display:flex;gap:24px;align-items:center}
+.topbar-links i{margin-right:5px}
+
+/* ── NAVBAR ── */
+nav{background:var(--white);position:sticky;top:0;z-index:1000;border-bottom:1.5px solid var(--border);transition:box-shadow .3s}
+nav.scrolled{box-shadow:var(--shadow)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:20px;height:68px}
+.logo{font-family:var(--font-display);font-size:22px;font-weight:700;color:var(--teal-dark);text-decoration:none;line-height:1.1;flex-shrink:0}
+.logo span{color:var(--orange);font-size:13px;font-family:var(--font-body);font-weight:500;display:block;letter-spacing:.5px}
+.nav-links{display:flex;gap:4px;align-items:center;flex:1;justify-content:center}
+.nav-links a,.dropdown-toggle{color:var(--text);text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:8px;transition:all .2s;cursor:pointer;background:none;border:none;font-family:var(--font-body);display:flex;align-items:center;gap:4px;white-space:nowrap}
+.nav-links a:hover,.dropdown-toggle:hover,.nav-links a.active{background:var(--teal-light);color:var(--teal)}
+.dropdown{position:relative}
+.dropdown-menu{position:absolute;top:calc(100% + 8px);left:0;background:var(--white);border:1px solid var(--border);border-radius:var(--radius);min-width:220px;box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transform:translateY(-8px);transition:all .25s;z-index:200}
+.dropdown:hover .dropdown-menu{opacity:1;visibility:visible;transform:translateY(0)}
+.dropdown-menu a{display:block;padding:10px 16px;font-size:13.5px;color:var(--text);text-decoration:none;transition:all .15s;border-radius:6px;margin:3px 5px}
+.dropdown-menu a:hover{background:var(--teal-light);color:var(--teal)}
+.nav-search{position:relative;flex-shrink:0}
+.nav-search input{border:1.5px solid var(--border);border-radius:30px;padding:7px 14px 7px 34px;font-size:13px;outline:none;width:160px;font-family:var(--font-body);transition:all .3s;background:var(--bg)}
+.nav-search input:focus{border-color:var(--teal);width:200px;background:#fff}
+.nav-search svg{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:15px;height:15px;stroke:var(--text-muted)}
+.btn-book{background:var(--orange);color:#fff;border:none;padding:10px 20px;border-radius:30px;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap;transition:all .2s;font-family:var(--font-body);text-decoration:none;flex-shrink:0}
+.btn-book:hover{background:var(--orange-dark);transform:translateY(-1px);box-shadow:0 4px 12px rgba(255,107,53,.4)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;background:none;border:none}
+.hamburger span{width:22px;height:2px;background:var(--text);border-radius:2px;transition:all .3s;display:block}
+
+/* ── HERO ── */
+.hero{background:linear-gradient(135deg,var(--teal-dark) 0%,var(--teal) 60%,var(--teal-mid) 100%);min-height:92vh;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle at 75% 50%,rgba(255,255,255,.06) 0%,transparent 60%),radial-gradient(circle at 20% 80%,rgba(255,255,255,.04) 0%,transparent 40%)}
+.hero-bg-circles{position:absolute;inset:0;pointer-events:none}
+.hero-bg-circles span{position:absolute;border-radius:50%;border:1.5px solid rgba(255,255,255,.1)}
+.hero-bg-circles span:nth-child(1){width:500px;height:500px;right:-100px;top:-100px}
+.hero-bg-circles span:nth-child(2){width:300px;height:300px;right:100px;bottom:50px}
+.hero-bg-circles span:nth-child(3){width:180px;height:180px;right:280px;top:150px}
+.hero-inner{max-width:1200px;margin:0 auto;padding:80px 24px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:30px;padding:6px 16px;font-size:13px;color:rgba(255,255,255,.9);margin-bottom:20px;backdrop-filter:blur(10px)}
+.hero-badge::before{content:'●';color:#4ade80;font-size:9px}
+.hero h1{font-family:var(--font-display);font-size:clamp(36px,5vw,58px);color:#fff;line-height:1.15;margin-bottom:20px;font-weight:700}
+.hero h1 em{font-style:normal;color:#7efce1}
+.hero p{color:rgba(255,255,255,.82);font-size:17px;line-height:1.7;margin-bottom:32px;font-weight:300;max-width:480px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn-primary{background:var(--orange);color:#fff;border:none;padding:14px 28px;border-radius:30px;font-size:15px;font-weight:600;cursor:pointer;transition:all .25s;font-family:var(--font-body);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn-primary:hover{background:var(--orange-dark);transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,107,53,.5)}
+.btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6);padding:13px 28px;border-radius:30px;font-size:15px;font-weight:500;cursor:pointer;transition:all .25s;font-family:var(--font-body);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn-outline:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.hero-stats{display:flex;gap:28px;margin-top:44px;flex-wrap:wrap}
+.hero-stat{text-align:center}
+.hero-stat .num{font-family:var(--font-display);font-size:32px;font-weight:700;color:#fff;line-height:1}
+.hero-stat .label{font-size:12px;color:rgba(255,255,255,.65);margin-top:4px;font-weight:400;letter-spacing:.5px}
+.hero-stat-divider{width:1px;background:rgba(255,255,255,.2);margin:0 4px}
+.hero-visual{display:flex;justify-content:center}
+.hero-card-stack{position:relative;width:340px;height:400px}
+.hero-card{position:absolute;background:rgba(255,255,255,.12);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius-lg);padding:24px}
+.hero-card.main{width:300px;top:20px;left:20px;right:20px}
+.hero-card.float1{width:200px;right:-20px;bottom:60px;background:rgba(255,255,255,.18)}
+.hero-card.float2{width:170px;left:-10px;bottom:10px;background:rgba(11,80,72,.5)}
+.hero-card h3{font-size:14px;font-weight:600;color:#fff;margin-bottom:8px}
+.hero-card p{font-size:12px;color:rgba(255,255,255,.75);line-height:1.5}
+.hero-rating{display:flex;align-items:center;gap:6px;margin-top:10px}
+.stars{color:#fbbf24;font-size:14px;letter-spacing:1px}
+.hero-rating span{font-size:12px;color:rgba(255,255,255,.8)}
+
+/* ── SECTION BASE ── */
+section{padding:90px 0}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.section-tag{display:inline-block;background:var(--teal-light);color:var(--teal);font-size:12px;font-weight:600;padding:5px 14px;border-radius:20px;letter-spacing:.8px;text-transform:uppercase;margin-bottom:14px}
+.section-title{font-family:var(--font-display);font-size:clamp(28px,4vw,42px);color:var(--teal-dark);margin-bottom:14px;line-height:1.2}
+.section-sub{color:var(--text-muted);font-size:16px;line-height:1.7;max-width:560px}
+.section-header{text-align:center;margin-bottom:56px}
+.section-header .section-sub{margin:0 auto}
+
+/* ── SERVICES ── */
+.services{background:var(--bg)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.service-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:28px 24px;transition:all .3s;cursor:pointer;position:relative;overflow:hidden}
+.service-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--teal),var(--teal-mid));opacity:0;transition:opacity .3s}
+.service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--teal)}
+.service-card:hover::before{opacity:1}
+.service-card>*{position:relative;z-index:1}
+.service-icon{width:52px;height:52px;background:var(--teal-light);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:16px;transition:all .3s}
+.service-card:hover .service-icon{background:rgba(255,255,255,.2)}
+.service-card h3{font-size:16px;font-weight:600;margin-bottom:8px;color:var(--teal-dark);transition:color .3s}
+.service-card p{font-size:13.5px;color:var(--text-muted);line-height:1.6;transition:color .3s}
+.service-card:hover h3,.service-card:hover p{color:#fff}
+.service-card:hover .service-icon svg{stroke:#fff}
+.service-arrow{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;color:var(--teal);margin-top:14px;transition:all .3s}
+.service-card:hover .service-arrow{color:rgba(255,255,255,.9)}
+
+/* ── WHY CHOOSE US ── */
+.why-us{background:var(--white)}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
+.stat-box{background:var(--teal-light);border-radius:var(--radius-lg);padding:28px 24px;border:1.5px solid var(--border)}
+.stat-box .num{font-family:var(--font-display);font-size:38px;color:var(--teal);font-weight:700;line-height:1}
+.stat-box .unit{font-size:20px;color:var(--teal-mid)}
+.stat-box .label{font-size:13px;color:var(--text-muted);margin-top:6px;font-weight:400}
+.why-features{display:flex;flex-direction:column;gap:20px;margin-top:28px}
+.why-feature{display:flex;gap:16px;align-items:flex-start}
+.why-feature-icon{width:42px;height:42px;background:var(--teal-light);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:20px}
+.why-feature-text h4{font-size:15px;font-weight:600;color:var(--teal-dark);margin-bottom:4px}
+.why-feature-text p{font-size:13.5px;color:var(--text-muted);line-height:1.6}
+
+/* ── DOCTOR ── */
+.doctor{background:var(--teal-dark);color:#fff;position:relative;overflow:hidden}
+.doctor::before{content:'';position:absolute;top:-100px;right:-100px;width:600px;height:600px;border-radius:50%;background:rgba(255,255,255,.03)}
+.doctor-inner{display:grid;grid-template-columns:1fr 1.5fr;gap:60px;align-items:center;position:relative;z-index:1}
+.doctor-img-wrap{position:relative}
+.doctor-img{width:100%;max-width:360px;border-radius:var(--radius-lg);background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.15);aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;font-size:80px;overflow:hidden}
+.doctor-img svg{opacity:.4}
+.doc-badge{position:absolute;bottom:-16px;right:-16px;background:var(--orange);border-radius:var(--radius);padding:14px 20px;text-align:center;box-shadow:0 8px 24px rgba(255,107,53,.4)}
+.doc-badge .years{font-family:var(--font-display);font-size:32px;font-weight:700;color:#fff;line-height:1}
+.doc-badge .text{font-size:11px;color:rgba(255,255,255,.85);font-weight:400}
+.doctor .section-tag{background:rgba(255,255,255,.12);color:rgba(255,255,255,.9)}
+.doctor .section-title{color:#fff}
+.doctor-name{font-family:var(--font-display);font-size:28px;color:#7efce1;margin-bottom:6px}
+.doctor-qual{font-size:14px;color:rgba(255,255,255,.65);margin-bottom:20px}
+.doctor-desc{color:rgba(255,255,255,.78);font-size:15.5px;line-height:1.8;margin-bottom:28px;font-weight:300}
+.doctor-creds{display:flex;flex-wrap:wrap;gap:10px}
+.cred-tag{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:6px 14px;font-size:12.5px;color:rgba(255,255,255,.85);font-weight:400}
+
+/* ── SERVICES TABS (Our Forte preview) ── */
+.forte{background:var(--bg)}
+.forte-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:40px;justify-content:center}
+.forte-tab{background:var(--white);border:1.5px solid var(--border);border-radius:30px;padding:9px 20px;font-size:13.5px;font-weight:500;cursor:pointer;transition:all .2s;color:var(--text-muted);font-family:var(--font-body)}
+.forte-tab.active,.forte-tab:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+.forte-content{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:center}
+.forte-info h3{font-family:var(--font-display);font-size:30px;color:var(--teal-dark);margin-bottom:14px}
+.forte-info p{color:var(--text-muted);font-size:15px;line-height:1.8;margin-bottom:20px}
+.forte-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.forte-list li{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--text)}
+.forte-list li::before{content:'✓';width:22px;height:22px;background:var(--teal-light);color:var(--teal);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0}
+.forte-visual{background:linear-gradient(135deg,var(--teal-light),var(--white));border-radius:var(--radius-lg);border:1.5px solid var(--border);padding:32px;min-height:300px;display:flex;flex-direction:column;justify-content:center}
+.price-tag{font-family:var(--font-display);font-size:40px;color:var(--teal);font-weight:700}
+.price-label{font-size:13px;color:var(--text-muted)}
+.comparison-mini{margin-top:20px}
+.comp-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border);font-size:13.5px}
+.comp-row:last-child{border:none}
+.comp-row .country{font-weight:500;color:var(--text-muted)}
+.comp-row .price-in{color:var(--teal);font-weight:700}
+.comp-row .price-out{color:#dc2626;font-weight:600}
+
+/* ── TOURISM BANNER ── */
+.tourism{background:linear-gradient(135deg,#0B3D35 0%,var(--teal) 100%);padding:70px 0;position:relative;overflow:hidden}
+.tourism::after{content:'';position:absolute;right:-80px;top:-80px;width:400px;height:400px;border-radius:50%;border:1px solid rgba(255,255,255,.08)}
+.tourism-inner{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center;position:relative;z-index:1}
+.tourism .section-tag{background:rgba(255,255,255,.15);color:#7efce1}
+.tourism .section-title{color:#fff;font-size:34px}
+.tourism p{color:rgba(255,255,255,.8);font-size:15px;line-height:1.8;margin-bottom:28px}
+.tourism-table{background:rgba(255,255,255,.08);border-radius:var(--radius-lg);border:1px solid rgba(255,255,255,.12);overflow:hidden;backdrop-filter:blur(10px)}
+.t-row{display:grid;grid-template-columns:1.5fr 1fr 1fr;padding:12px 20px;border-bottom:1px solid rgba(255,255,255,.08);font-size:13.5px;align-items:center}
+.t-row:last-child{border:none}
+.t-head{background:rgba(255,255,255,.08);font-weight:600;font-size:12px;letter-spacing:.5px;color:rgba(255,255,255,.7)}
+.t-row .treatment{color:rgba(255,255,255,.85);font-weight:500}
+.t-row .usa{color:#f87171;font-weight:600}
+.t-row .india{color:#4ade80;font-weight:700}
+
+/* ── TESTIMONIALS ── */
+.testimonials{background:var(--white)}
+.testimonials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.testimonial-card{background:var(--bg);border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:28px 24px;position:relative}
+.testimonial-card::before{content:'"';position:absolute;top:16px;right:20px;font-family:var(--font-display);font-size:72px;color:var(--teal-light);line-height:1;pointer-events:none;font-style:italic;color:rgba(11,123,110,.12)}
+.testimonial-stars{color:#f59e0b;font-size:15px;letter-spacing:2px;margin-bottom:14px}
+.testimonial-text{font-size:14.5px;color:var(--text);line-height:1.75;margin-bottom:20px;font-style:italic;font-weight:300}
+.testimonial-author{display:flex;align-items:center;gap:12px}
+.author-avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--teal-mid));display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:15px}
+.author-name{font-weight:600;font-size:14px;color:var(--teal-dark)}
+.author-location{font-size:12px;color:var(--text-muted)}
+
+/* ── GALLERY PREVIEW ── */
+.gallery-preview{background:var(--bg)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery-item{border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:4/3;cursor:pointer;background:var(--teal-light);border:1.5px solid var(--border)}
+.gallery-item:first-child{grid-row:1/3;aspect-ratio:auto}
+.gallery-placeholder{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--teal-mid)}
+.gallery-placeholder svg{width:36px;height:36px;opacity:.5}
+.gallery-placeholder span{font-size:12px;font-weight:500;color:var(--text-muted)}
+.gallery-overlay{position:absolute;inset:0;background:rgba(11,80,72,.65);opacity:0;transition:opacity .3s;display:flex;align-items:center;justify-content:center}
+.gallery-item:hover .gallery-overlay{opacity:1}
+.gallery-overlay span{color:#fff;font-size:13px;font-weight:600;letter-spacing:.5px}
+.gallery-cta{text-align:center;margin-top:36px}
+
+/* ── OFFERS ── */
+.offers{background:var(--white)}
+.offer-card{background:linear-gradient(135deg,var(--teal-dark),var(--teal));border-radius:var(--radius-lg);padding:48px;color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.offer-card::after{content:'17';font-family:var(--font-display);font-size:200px;font-weight:700;color:rgba(255,255,255,.04);position:absolute;right:-10px;bottom:-40px;line-height:1}
+.offer-price{font-family:var(--font-display);font-size:72px;font-weight:700;color:#fff;line-height:1}
+.offer-price sup{font-size:32px;vertical-align:top;margin-top:16px;font-family:var(--font-body);font-weight:400}
+.offer-price span{font-size:18px;font-weight:400;font-family:var(--font-body);color:rgba(255,255,255,.7)}
+.offer-benefits{list-style:none;display:flex;flex-direction:column;gap:10px;margin:20px 0 28px}
+.offer-benefits li{display:flex;align-items:center;gap:10px;font-size:14px;color:rgba(255,255,255,.85)}
+.offer-benefits li::before{content:'✓';background:rgba(255,255,255,.15);width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;flex-shrink:0}
+.btn-white{background:#fff;color:var(--teal);border:none;padding:14px 28px;border-radius:30px;font-size:15px;font-weight:700;cursor:pointer;transition:all .25s;font-family:var(--font-body);display:inline-block;text-decoration:none}
+.btn-white:hover{background:#f0f9f7;transform:translateY(-1px);box-shadow:0 8px 24px rgba(0,0,0,.15)}
+
+/* ── FAQ ── */
+.faq{background:var(--bg)}
+.faq-list{display:flex;flex-direction:column;gap:12px;max-width:800px;margin:0 auto}
+.faq-item{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius);overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:var(--teal)}
+.faq-question{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;cursor:pointer;font-size:15px;font-weight:500;color:var(--teal-dark);transition:color .2s;user-select:none}
+.faq-question:hover{color:var(--teal)}
+.faq-icon{width:26px;height:26px;background:var(--teal-light);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .3s;font-size:18px;color:var(--teal);font-weight:300;line-height:1}
+.faq-item.open .faq-icon{background:var(--teal);color:#fff;transform:rotate(45deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s}
+.faq-answer.open{max-height:300px;padding:0 22px 18px}
+.faq-answer p{font-size:14px;color:var(--text-muted);line-height:1.75}
+
+/* ── BLOG ── */
+.blog{background:var(--white)}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.blog-card{border-radius:var(--radius-lg);overflow:hidden;border:1.5px solid var(--border);transition:all .3s;background:var(--white)}
+.blog-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--teal)}
+.blog-img{height:180px;background:linear-gradient(135deg,var(--teal-light),var(--teal));display:flex;align-items:center;justify-content:center;font-size:48px}
+.blog-cat{display:inline-block;background:var(--teal-light);color:var(--teal);font-size:11px;font-weight:600;padding:4px 12px;border-radius:20px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:10px}
+.blog-body{padding:22px}
+.blog-date{font-size:12px;color:var(--text-muted);margin-bottom:8px}
+.blog-title{font-family:var(--font-display);font-size:17px;color:var(--teal-dark);line-height:1.4;margin-bottom:10px;font-weight:600}
+.blog-excerpt{font-size:13.5px;color:var(--text-muted);line-height:1.65}
+.blog-read{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;color:var(--teal);margin-top:14px;text-decoration:none;transition:gap .2s}
+.blog-read:hover{gap:10px}
+
+/* ── CONTACT SECTION ── */
+.contact{background:var(--bg)}
+.contact-inner{display:grid;grid-template-columns:1fr 1.2fr;gap:50px}
+.contact-info h3{font-family:var(--font-display);font-size:26px;color:var(--teal-dark);margin-bottom:18px}
+.contact-info p{color:var(--text-muted);font-size:14.5px;line-height:1.75;margin-bottom:24px}
+.contact-items{display:flex;flex-direction:column;gap:16px}
+.contact-item{display:flex;gap:14px;align-items:flex-start}
+.contact-item-icon{width:42px;height:42px;background:var(--teal-light);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:18px}
+.contact-item-text h4{font-size:13px;font-weight:600;color:var(--teal-dark);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px}
+.contact-item-text p,.contact-item-text a{font-size:14.5px;color:var(--text-muted);text-decoration:none;line-height:1.6}
+.contact-item-text a:hover{color:var(--teal)}
+.hours-grid{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;font-size:13.5px;color:var(--text-muted)}
+.hours-grid .day{font-weight:500;color:var(--text)}
+.map-placeholder{margin-top:24px;background:var(--teal-light);border-radius:var(--radius);height:180px;border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;gap:10px;color:var(--teal-mid);font-size:14px;font-weight:500}
+
+/* ── FORM ── */
+.form-card{background:var(--white);border-radius:var(--radius-lg);padding:36px;border:1.5px solid var(--border);box-shadow:var(--shadow)}
+.form-card h3{font-family:var(--font-display);font-size:22px;color:var(--teal-dark);margin-bottom:4px}
+.form-card p{font-size:13.5px;color:var(--text-muted);margin-bottom:24px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-group{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.form-group label{font-size:13px;font-weight:600;color:var(--teal-dark);letter-spacing:.3px}
+.form-group input,.form-group select,.form-group textarea{border:1.5px solid var(--border);border-radius:8px;padding:11px 14px;font-size:14px;font-family:var(--font-body);color:var(--text);outline:none;transition:border-color .2s;background:var(--bg);width:100%}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--teal);background:#fff}
+.form-group textarea{resize:vertical;min-height:90px}
+.btn-submit{background:var(--teal);color:#fff;border:none;padding:14px;border-radius:10px;font-size:15px;font-weight:600;cursor:pointer;transition:all .25s;font-family:var(--font-body);width:100%;margin-top:6px}
+.btn-submit:hover{background:var(--teal-dark);transform:translateY(-1px);box-shadow:0 6px 20px rgba(11,123,110,.4)}
+
+/* ── FOOTER ── */
+footer{background:#0a2820;color:rgba(255,255,255,.75);padding:60px 0 28px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px}
+.footer-brand .logo{color:var(--teal-light);margin-bottom:14px;display:block;font-size:20px}
+.footer-brand .logo span{color:rgba(255,255,255,.5)}
+.footer-brand p{font-size:13.5px;line-height:1.8;color:rgba(255,255,255,.55);margin-bottom:20px}
+.footer-social{display:flex;gap:10px}
+.social-btn{width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;font-size:16px;cursor:pointer;transition:all .2s;text-decoration:none;color:rgba(255,255,255,.7)}
+.social-btn:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+.footer-col h4{font-size:13px;font-weight:700;color:#fff;text-transform:uppercase;letter-spacing:.8px;margin-bottom:18px}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.footer-col ul li a{color:rgba(255,255,255,.55);text-decoration:none;font-size:13.5px;transition:color .2s}
+.footer-col ul li a:hover{color:var(--teal-light)}
+.footer-col .hours{display:flex;flex-direction:column;gap:8px}
+.footer-col .h-row{font-size:13px;color:rgba(255,255,255,.55)}
+.footer-col .h-row strong{color:rgba(255,255,255,.8)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:rgba(255,255,255,.4);flex-wrap:wrap;gap:10px}
+.footer-bottom a{color:rgba(255,255,255,.55);text-decoration:none}
+
+/* ── WHATSAPP ── */
+.whatsapp-btn{position:fixed;bottom:28px;right:28px;z-index:9999;background:#25D366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(37,211,102,.4);text-decoration:none;transition:all .3s;animation:pulse-wa 2.5s infinite}
+.whatsapp-btn:hover{transform:scale(1.1);box-shadow:0 10px 32px rgba(37,211,102,.5)}
+.whatsapp-btn svg{width:28px;height:28px;fill:#fff}
+@keyframes pulse-wa{0%,100%{box-shadow:0 6px 24px rgba(37,211,102,.4)}50%{box-shadow:0 6px 24px rgba(37,211,102,.4),0 0 0 12px rgba(37,211,102,.1)}}
+
+/* ── MOBILE ── */
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-visual{display:none}
+  .why-grid{grid-template-columns:1fr}
+  .doctor-inner{grid-template-columns:1fr}
+  .forte-content{grid-template-columns:1fr}
+  .tourism-inner{grid-template-columns:1fr}
+  .offer-card{grid-template-columns:1fr}
+  .contact-inner{grid-template-columns:1fr}
+  .blog-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+  .gallery-item:first-child{grid-row:auto;aspect-ratio:4/3}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .form-row{grid-template-columns:1fr}
+  .nav-links,.nav-search{display:none}
+  .hamburger{display:flex}
+  .nav-links.mobile-open{display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:var(--white);border-bottom:1px solid var(--border);padding:16px 24px;gap:4px;z-index:999}
+  .nav-links.mobile-open .dropdown-menu{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:none;background:var(--teal-light);margin-top:4px;margin-bottom:4px}
+}
+@media(max-width:600px){
+  .footer-grid{grid-template-columns:1fr}
+  .topbar-links{gap:14px}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .services-grid{grid-template-columns:1fr}
+  .testimonials-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:1fr}
+}
+
+/* ── ANIMATIONS ── */
+.fade-in{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-links">
+      <a href="tel:+919898212228">📞 +91 12322 12228</a>
+      <a href="tel:+917940299909">📞 +91 2323232323</a>
+      <a href="mailto:Xyzdentalclinic@gmail.com">✉ Xyzdentalclinic@gmail.com</a>
+    </div>
+    <div class="topbar-links">
+      <span>⏰ Mon–Sat: 9:30–1:30 | 4:30–8:30</span>
+      <a href="#contact" style="background:var(--orange);color:#fff;padding:3px 12px;border-radius:20px;font-weight:600;font-size:12px">Emergency? Call Now</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo">Smile Dental<span>Clinic & Implant Center</span></a>
+    <div class="nav-links" id="navLinks">
+      <div class="dropdown">
+        <button class="dropdown-toggle">About Us ▾</button>
+        <div class="dropdown-menu">
+          <a href="#about">About the Clinic</a>
+          <a href="#doctor">Doctor's Profile</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#offers">Our Offers</a>
+          <a href="#courses">Implant Courses</a>
+          <a href="#faq">FAQs</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropdown-toggle">Our Forte ▾</button>
+        <div class="dropdown-menu">
+          <a href="#forte">Dental Implants</a>
+          <a href="#forte">All-on-4 / All-on-6</a>
+          <a href="#forte">Advanced Implantology</a>
+          <a href="#forte">Cosmetic Dentistry</a>
+          <a href="#forte">Smile Makeover</a>
+          <a href="#forte">Clear Aligners</a>
+          <a href="#forte">Veneers</a>
+          <a href="#forte">Laser Dentistry</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropdown-toggle">Our Services ▾</button>
+        <div class="dropdown-menu">
+          <a href="#">Painless RCT</a>
+          <a href="#">Crowns & Bridges</a>
+          <a href="#">Fillings</a>
+          <a href="#">Wisdom Tooth Removal</a>
+          <a href="#">Surgical Treatments</a>
+          <a href="#">Gum Treatment</a>
+          <a href="#">Braces</a>
+          <a href="#">Dentures</a>
+        </div>
+      </div>
+      <a href="#tourism">Dental Tourism</a>
+      <div class="dropdown">
+        <button class="dropdown-toggle">Gallery ▾</button>
+        <div class="dropdown-menu">
+          <a href="#gallery">Clinic Gallery</a>
+          <a href="#gallery">Implant Cases</a>
+          <a href="#gallery">Smile Makeovers</a>
+          <a href="#gallery">Veneers Cases</a>
+          <a href="#gallery">Braces & Aligners</a>
+        </div>
+      </div>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" placeholder="Search services...">
+    </div>
+    <!-- <a href="#contact" class="btn-book">Book Appointment</a> -->
+    <button class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('mobile-open')" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg-circles"><span></span><span></span><span></span></div>
+  <div class="hero-inner container">
+    <div class="hero-text">
+      <div class="hero-badge">Ahmedabad's Premier Implant Center</div>
+      <h1>Your Smile Deserves <em>Expert Care</em></h1>
+      <p>17+ years of excellence in dental implants, cosmetic dentistry & advanced oral surgery. International-standard care at affordable prices in Naranpura, Ahmedabad.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">📅 Book Appointment</a>
+        <a href="#gallery" class="btn-outline">View Gallery →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="num">17<span style="font-size:20px">+</span></div><div class="label">Years Experience</div></div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat"><div class="num">10K<span style="font-size:18px">+</span></div><div class="label">Cases Treated</div></div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat"><div class="num">98<span style="font-size:20px">%</span></div><div class="label">Success Rate</div></div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat"><div class="num">50<span style="font-size:16px">+</span></div><div class="label">Intl. Patients</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-stack">
+        <div class="hero-card main">
+          <h3>🦷 Dental Implant Surgery</h3>
+          <p>Single-day procedures with permanent results. Swiss & Korean implant brands available.</p>
+          <div class="hero-rating"><div class="stars">★★★★★</div><span>4.9/5 from 500+ reviews</span></div>
+        </div>
+        <div class="hero-card float1">
+          <h3>💎 All-on-4</h3>
+          <p>Full mouth in one day from ₹1,40,000</p>
+        </div>
+        <div class="hero-card float2">
+          <h3 style="font-size:12px">🌍 International Patients</h3>
+          <p style="font-size:11px">Save 70% vs USA prices</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services fade-in" id="services">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">What We Offer</div>
+      <h2 class="section-title">Comprehensive Dental Care</h2>
+      <p class="section-sub">From routine checkups to complex implant surgeries — all under one roof with the latest technology.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B7B6E" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Dental Implants</h3>
+        <p>Permanent tooth replacement with Straumann, Osstem & MIS implants.</p>
+        <div class="service-arrow">Learn more →</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B7B6E" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
+        <h3>Smile Makeover</h3>
+        <p>Digital Smile Design + veneers, crowns, whitening for a perfect smile.</p>
+        <div class="service-arrow">Learn more →</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B7B6E" stroke-width="2" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <h3>Clear Aligners</h3>
+        <p>Invisalign, ClearCorrect & more — straighten teeth invisibly.</p>
+        <div class="service-arrow">Learn more →</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B7B6E" stroke-width="2" stroke-linecap="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z"/></svg></div>
+        <h3>Laser Dentistry</h3>
+        <p>Painless LANAP gum therapy, cavity removal & whitening.</p>
+        <div class="service-arrow">Learn more →</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B7B6E" stroke-width="2" stroke-linecap="round"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/><path d="M8.5 8.5v.01"/><path d="M16 15.5v.01"/><path d="M12 12v.01"/></svg></div>
+        <h3>Root Canal (RCT)</h3>
+        <p>Single-sitting painless RCT with rotary Dentsply systems.</p>
+        <div class="service-arrow">Learn more →</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B7B6E" stroke-width="2" stroke-linecap="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <h3>Veneers</h3>
+        <p>Emax, Cerec & Empress ceramic veneers in just 5–7 days.</p>
+        <div class="service-arrow">Learn more →</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B7B6E" stroke-width="2" stroke-linecap="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h3>Crowns & Bridges</h3>
+        <p>Digital-scan, metal-free Zirconia & Emax crowns with warranty.</p>
+        <div class="service-arrow">Learn more →</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B7B6E" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg></div>
+        <h3>Dental Tourism</h3>
+        <p>International patient services — save 50–75% vs Western costs.</p>
+        <div class="service-arrow">Learn more →</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-us fade-in" id="about">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <div class="section-tag">Why Xyz Dental</div>
+        <h2 class="section-title">Ahmedabad's Most Trusted Dental Practice</h2>
+        <p class="section-sub">With over 17 years of clinical excellence, Dr. XYZ S.  combines advanced technology with compassionate care for unmatched results.</p>
+        <div class="stats-grid">
+          <div class="stat-box"><div class="num">17<span class="unit">+</span></div><div class="label">Years of Excellence</div></div>
+          <div class="stat-box"><div class="num">10K<span class="unit">+</span></div><div class="label">Patients Treated</div></div>
+          <div class="stat-box"><div class="num">98<span class="unit">%</span></div><div class="label">Implant Success Rate</div></div>
+          <div class="stat-box"><div class="num">50<span class="unit">+</span></div><div class="label">International Patients</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="why-features">
+          <div class="why-feature">
+            <div class="why-feature-icon">🏆</div>
+            <div class="why-feature-text">
+              <h4>International Standard Equipment</h4>
+              <p>Dentsply rotary, Owandy RVG, 3Shape digital scanner, CBCT — the best tools for precise treatment.</p>
+            </div>
+          </div>
+          <div class="why-feature">
+            <div class="why-feature-icon">🔬</div>
+            <div class="why-feature-text">
+              <h4>All Specialties Under One Roof</h4>
+              <p>Implantology, orthodontics, oral surgery, cosmetic dentistry — complete dental care without referrals.</p>
+            </div>
+          </div>
+          <div class="why-feature">
+            <div class="why-feature-icon">💰</div>
+            <div class="why-feature-text">
+              <h4>Transparent Pricing</h4>
+              <p>Clear price lists for every treatment. No hidden costs. EMI options available for major procedures.</p>
+            </div>
+          </div>
+          <div class="why-feature">
+            <div class="why-feature-icon">🌍</div>
+            <div class="why-feature-text">
+              <h4>IDA & Gujarat Dental Council Registered</h4>
+              <p>Fully accredited. Accepts VISA, Mastercard. International patients from USA, UK, Australia & more.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTOR -->
+<section class="doctor fade-in" id="doctor">
+  <div class="container">
+    <div class="doctor-inner">
+      <div class="doctor-img-wrap">
+        <div class="doctor-img">
+          <svg width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <div class="doc-badge"><div class="years">MDS</div><div class="text">Oral & Maxillofacial</div></div>
+      </div>
+      <div>
+        <div class="section-tag">Meet Your Doctor</div>
+        <div class="doctor-name">Dr. XYZ S. </div>
+        <div class="doctor-qual">MDS – Oral & Maxillofacial Surgery | Implantologist | Cosmetic Dentist</div>
+        <p class="doctor-desc">With 17+ years of specialized experience, Dr. Patel is a leading authority in dental implants, advanced oral surgery, and aesthetic dentistry in Ahmedabad. He has successfully treated thousands of patients — locally and internationally — using the latest evidence-based techniques and world-class equipment.</p>
+        <div class="doctor-creds">
+          <span class="cred-tag">🎓 MDS Qualified</span>
+          <span class="cred-tag">🦷 17+ Years Experience</span>
+          <span class="cred-tag">🏥 IDA Member</span>
+          <span class="cred-tag">🌍 Int'l Implant Trainer</span>
+          <span class="cred-tag">🔬 CBCT Certified</span>
+          <span class="cred-tag">📋 Gujarat Dental Council</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUR FORTE -->
+<section class="forte fade-in" id="forte">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Our Expertise</div>
+      <h2 class="section-title">Our Forte — Specialized Treatments</h2>
+      <p class="section-sub">Click a treatment to explore our specialized services and see real patient results.</p>
+    </div>
+    <div class="forte-tabs">
+      <button class="forte-tab active" onclick="showForte(0,this)">Dental Implants</button>
+      <button class="forte-tab" onclick="showForte(1,this)">All-on-4 / All-on-6</button>
+      <button class="forte-tab" onclick="showForte(2,this)">Clear Aligners</button>
+      <button class="forte-tab" onclick="showForte(3,this)">Veneers</button>
+      <button class="forte-tab" onclick="showForte(4,this)">Laser Dentistry</button>
+    </div>
+    <div class="forte-content" id="forteContent">
+      <div class="forte-info">
+        <h3 id="forte-title">Dental Implants</h3>
+        <p id="forte-desc">The gold standard for missing teeth. A titanium post is placed in the jawbone and topped with a natural-looking crown. We use world-leading brands for permanent, lifelong results.</p>
+        <ul class="forte-list" id="forte-list">
+          <li>Straumann (Switzerland), Osstem (Korea), MIS (Israel)</li>
+          <li>Single tooth to full-mouth rehabilitation</li>
+          <li>3D CBCT guided surgery for precision</li>
+          <li>Flapless & minimally invasive options</li>
+          <li>Lifetime warranty on implant post</li>
+        </ul>
+        <a href="#contact" class="btn-primary" style="display:inline-flex">Book Free Consultation →</a>
+      </div>
+      <div class="forte-visual">
+        <div class="price-tag" id="forte-price">₹25,000</div>
+        <div class="price-label" id="forte-plabel">per implant (single tooth)</div>
+        <div class="comparison-mini">
+          <div class="comp-row">
+            <span class="country">🇺🇸 USA</span>
+            <span class="price-out" id="us-price">$3,000–5,000</span>
+          </div>
+          <div class="comp-row">
+            <span class="country">🇦🇺 Australia</span>
+            <span class="price-out" id="au-price">$5,000–7,000</span>
+          </div>
+          <div class="comp-row" style="border-bottom:2px solid var(--teal);padding-bottom:14px">
+            <span class="country" style="font-weight:700;color:var(--teal-dark)">🇮🇳 Ahmedabad</span>
+            <span class="price-in" id="in-price">₹25,000–45,000</span>
+          </div>
+          <div style="margin-top:12px;padding:10px;background:rgba(29,158,117,.08);border-radius:8px;font-size:13px;color:var(--teal-dark);font-weight:500">💡 Save up to <span id="forte-saving" style="color:var(--teal);font-weight:700">75%</span> vs international prices</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DENTAL TOURISM -->
+<section class="tourism fade-in" id="tourism">
+  <div class="container">
+    <div class="tourism-inner">
+      <div>
+        <div class="section-tag">Dental Tourism</div>
+        <h2 class="section-title">World-Class Care. Indian Prices.</h2>
+        <p>Patients from the USA, UK, Australia & UAE travel to Ahmedabad for high-quality dental care at a fraction of the cost. We handle all your needs — from airport assistance to treatment coordination.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px">
+          <span style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:8px 16px;font-size:13px;color:rgba(255,255,255,.85)">✈️ Airport Pickup</span>
+          <span style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:8px 16px;font-size:13px;color:rgba(255,255,255,.85)">🏨 Hotel Assistance</span>
+          <span style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:8px 16px;font-size:13px;color:rgba(255,255,255,.85)">💳 VISA/Mastercard</span>
+          <span style="background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:8px;padding:8px 16px;font-size:13px;color:rgba(255,255,255,.85)">📋 IDA Registered</span>
+        </div>
+        <a href="#contact" class="btn-white">Plan Your Dental Trip →</a>
+      </div>
+      <div class="tourism-table">
+        <div class="t-row t-head"><span>Treatment</span><span>🇺🇸 USA</span><span>🇮🇳 India</span></div>
+        <div class="t-row"><span class="treatment">Dental Filling</span><span class="usa">$300</span><span class="india">$20</span></div>
+        <div class="t-row"><span class="treatment">Root Canal</span><span class="usa">$1,500</span><span class="india">$45–65</span></div>
+        <div class="t-row"><span class="treatment">Dental Implant</span><span class="usa">$4,000</span><span class="india">$250–450</span></div>
+        <div class="t-row"><span class="treatment">Zirconia Crown</span><span class="usa">$1,500</span><span class="india">$93–190</span></div>
+        <div class="t-row"><span class="treatment">All-on-4</span><span class="usa">$30,000</span><span class="india">$2,000–3,000</span></div>
+        <div class="t-row"><span class="treatment">Veneers (per tooth)</span><span class="usa">$1,200</span><span class="india">$120–200</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials fade-in" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Patient Stories</div>
+      <h2 class="section-title">What Our Patients Say</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">Dr. Patel is exceptional. I flew in from New Jersey specifically for my All-on-4 implants and saved over $40,000 compared to US prices. The treatment was flawless and the clinic felt world-class.</p>
+        <div class="testimonial-author"><div class="author-avatar">RK</div><div><div class="author-name">Rajesh Kumar</div><div class="author-location">New Jersey, USA 🇺🇸</div></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">I was terrified of the dentist but Dr. Patel made the entire root canal experience completely painless. Modern equipment, caring staff, and honest pricing. Highly recommend!</p>
+        <div class="testimonial-author"><div class="author-avatar">PS</div><div><div class="author-name">Priya Shah</div><div class="author-location">Ahmedabad, Gujarat 🇮🇳</div></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">My veneers look absolutely natural — friends can't believe they're not my real teeth. The digital smile design preview was brilliant. Got exactly what I hoped for.</p>
+        <div class="testimonial-author"><div class="author-avatar">AM</div><div><div class="author-name">Anita Mehta</div><div class="author-location">Dubai, UAE 🇦🇪</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY PREVIEW -->
+<section class="gallery-preview fade-in" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Our Work</div>
+      <h2 class="section-title">Real Results, Real Patients</h2>
+      <p class="section-sub">Browse our before & after gallery across implants, veneers, smile makeovers and more.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Full Mouth Implant Case</span></div>
+        <div class="gallery-overlay"><span>🔍 View Case</span></div>
+      </div>
+      <div class="gallery-item"><div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Veneer Smile Design</span></div><div class="gallery-overlay"><span>🔍 View Case</span></div></div>
+      <div class="gallery-item"><div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Clear Aligner Result</span></div><div class="gallery-overlay"><span>🔍 View Case</span></div></div>
+      <div class="gallery-item"><div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Laser Gum Treatment</span></div><div class="gallery-overlay"><span>🔍 View Case</span></div></div>
+      <div class="gallery-item"><div class="gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Braces Correction</span></div><div class="gallery-overlay"><span>🔍 View Case</span></div></div>
+    </div>
+    <div class="gallery-cta">
+      <a href="#contact" class="btn-primary" style="display:inline-flex">View Full Gallery →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ANNUAL OFFER -->
+<section class="offers fade-in" id="offers">
+  <div class="container">
+    <div class="offer-card">
+      <div>
+        <div class="section-tag" style="background:rgba(255,255,255,.15);color:rgba(255,255,255,.9)">17th Anniversary Offer</div>
+        <h2 style="font-family:var(--font-display);font-size:32px;color:#fff;margin-bottom:14px">Annual Dental Plan</h2>
+        <p style="color:rgba(255,255,255,.75);font-size:15px;line-height:1.7;margin-bottom:0">Get comprehensive dental care for your family at an unbeatable price.</p>
+        <ul class="offer-benefits">
+          <li>Free dental consultations for 1 year</li>
+          <li>2 Free digital X-rays</li>
+          <li>2 Free professional scalings (for 2 members)</li>
+          <li>10% discount on all treatments</li>
+          <li>Priority appointment booking</li>
+          <li>Dental emergency helpline number</li>
+        </ul>
+        <a href="#contact" class="btn-white">Claim Offer Now →</a>
+      </div>
+      <div style="text-align:center;z-index:1;position:relative">
+        <div style="color:rgba(255,255,255,.5);font-size:14px;margin-bottom:8px;text-decoration:line-through">Value ₹5,000+</div>
+        <div class="offer-price"><sup>₹</sup>1,199<span>/year</span></div>
+        <div style="color:rgba(255,255,255,.65);font-size:13px;margin-top:10px">for 2 family members · 1 year validity</div>
+        <div style="margin-top:20px;background:rgba(255,255,255,.1);border-radius:12px;padding:16px">
+          <div style="font-size:12px;color:rgba(255,255,255,.6);margin-bottom:6px">SAVINGS BREAKDOWN</div>
+          <div style="display:flex;flex-direction:column;gap:6px;font-size:13px">
+            <div style="display:flex;justify-content:space-between;color:rgba(255,255,255,.75)"><span>Consultations (×4)</span><span>₹1,200</span></div>
+            <div style="display:flex;justify-content:space-between;color:rgba(255,255,255,.75)"><span>X-rays (×2)</span><span>₹800</span></div>
+            <div style="display:flex;justify-content:space-between;color:rgba(255,255,255,.75)"><span>Scalings (×2)</span><span>₹2,200</span></div>
+            <div style="border-top:1px solid rgba(255,255,255,.2);padding-top:8px;display:flex;justify-content:space-between;font-weight:700;color:#7efce1"><span>Total Value</span><span>₹4,200</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq fade-in" id="faq">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Common Questions</div>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">Is dental implant surgery painful? <span class="faq-icon">+</span></div>
+        <div class="faq-answer"><p>No — implant surgery is performed under local anaesthesia, making it completely comfortable. Most patients report less discomfort than a tooth extraction. Post-operative soreness is manageable with regular painkillers and typically resolves within 2–3 days.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">How long do dental implants last? <span class="faq-icon">+</span></div>
+        <div class="faq-answer"><p>With proper care and good oral hygiene, dental implants can last a lifetime. The implant post integrates with your jawbone permanently. The crown on top may need replacement after 15–20 years due to normal wear. Our implants carry a manufacturer warranty.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">What is All-on-4 and am I a candidate? <span class="faq-icon">+</span></div>
+        <div class="faq-answer"><p>All-on-4 uses just 4 implants to support a full arch of teeth — ideal for people with most or all teeth missing. Most patients qualify, even those with some bone loss, because the rear implants are placed at an angle. Dr. Patel will assess your suitability with a CBCT scan and OPG X-ray.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">How long does Clear Aligner treatment take? <span class="faq-icon">+</span></div>
+        <div class="faq-answer"><p>Treatment duration depends on the severity of misalignment. Mild cases may complete in 4–6 months; moderate cases 9–12 months; complex cases up to 18 months. We offer Invisalign, ClearCorrect, Flash, Novoalign and Dentcare brands for all budgets.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">What is the cost of veneers in Ahmedabad? <span class="faq-icon">+</span></div>
+        <div class="faq-answer"><p>Veneer costs vary by material: Emax Cad veneers range from ₹10,000–₹18,000 per tooth. Porcelain veneers: ₹8,000–₹15,000 per tooth. A full smile makeover (8–10 veneers) typically costs ₹80,000–₹1,60,000 — vs $12,000–$20,000 in the USA.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">Do you offer payment plans or EMI? <span class="faq-icon">+</span></div>
+        <div class="faq-answer"><p>Yes. We offer flexible payment options including 0% EMI on major treatments through select banks. We accept VISA, Mastercard, UPI, and net banking. Our Annual Dental Plan at just ₹1,199 is also an excellent way to reduce overall dental expenses.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="blog fade-in" id="blog">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Education</div>
+      <h2 class="section-title">Latest from Our Blog</h2>
+      <p class="section-sub">Expert insights on dental health, implants, cosmetic dentistry, and more from Dr. Xyzesh S. Patel.</p>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-img">🦷</div>
+        <div class="blog-body">
+          <div class="blog-cat">Dental Implants</div>
+          <div class="blog-date">April 2, 2026</div>
+          <div class="blog-title">Treating Severe Maxillary Bone Loss with Full Mouth Dental Implants</div>
+          <p class="blog-excerpt">When traditional implants aren't possible due to bone loss, advanced techniques like sinus lift, GBR, and basal implants open new doors...</p>
+          <a href="#" class="blog-read">Read More →</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img">🌟</div>
+        <div class="blog-body">
+          <div class="blog-cat">Dental Implants</div>
+          <div class="blog-date">December 19, 2025</div>
+          <div class="blog-title">Best Dental Implant in the World at Ahmedabad India – Expert Comparison</div>
+          <p class="blog-excerpt">Straumann, NobelActive, Osstem, MIS — which implant brand is right for you? An expert comparison of the world's leading implant systems...</p>
+          <a href="#" class="blog-read">Read More →</a>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-img">💸</div>
+        <div class="blog-body">
+          <div class="blog-cat">Dental Tourism</div>
+          <div class="blog-date">September 27, 2025</div>
+          <div class="blog-title">Cost Comparison of Dental Implant in Ahmedabad VS USA/Europe</div>
+          <p class="blog-excerpt">Why are thousands of NRIs and international patients choosing Ahmedabad for their dental care? A detailed cost analysis...</p>
+          <a href="#" class="blog-read">Read More →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact fade-in" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Get In Touch</div>
+      <h2 class="section-title">Book Your Appointment</h2>
+    </div>
+    <div class="contact-inner">
+      <div class="contact-info">
+        <h3>Visit Us in Ahmedabad</h3>
+        <p>We're conveniently located in Naranpura with easy access from the BRTS corridor. Walk-ins welcome during clinic hours.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+              <h4>Address</h4>
+              <p>F-10, First Floor, Aakash III Complex, above Hyundai,<br>near Jaymangal BRTS, 132 Feet Ring Road,<br>Naranpura, Ahmedabad – 380013</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div class="contact-item-text">
+              <h4>Phone</h4>
+              <a href="tel:+919898212228">+91 12322 12228</a><br>
+              <a href="tel:+917940299909">+91 12322 12228</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div class="contact-item-text">
+              <h4>Email</h4>
+              <a href="mailto:Xyzdentalclinic@gmail.com">xyzclinic@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">⏰</div>
+            <div class="contact-item-text">
+              <h4>Clinic Hours</h4>
+              <div class="hours-grid">
+                <span class="day">Mon – Sat</span><span>9:30 AM – 1:30 PM</span>
+                <span class="day">Mon – Sat</span><span>4:30 PM – 8:30 PM</span>
+                <span class="day">Sunday</span><span>Closed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="map-placeholder">
+          <span>📍</span>
+          <span>Naranpura, GUJARAT – 380013</span>
+        </div>
+      </div>
+      <div>
+        <div class="form-card">
+          <h3>Request an Appointment</h3>
+          <p>Fill in your details and we'll confirm within 1 business day.</p>
+          <form onsubmit="submitForm(event)">
+            <div class="form-row">
+              <div class="form-group"><label>First Name *</label><input type="text" placeholder="Raj" required></div>
+              <div class="form-group"><label>Last Name *</label><input type="text" placeholder="Patel" required></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label>Phone *</label><input type="tel" placeholder="+91 98765 43210" required></div>
+              <div class="form-group"><label>Date of Birth</label><input type="date"></div>
+            </div>
+            <div class="form-group"><label>Email Address *</label><input type="email" placeholder="raj@example.com" required></div>
+            <div class="form-group">
+              <label>Reason for Visit *</label>
+              <select required>
+                <option value="">Select treatment</option>
+                <option>Dental Implants</option>
+                <option>All-on-4 / All-on-6</option>
+                <option>Clear Aligners / Invisalign</option>
+                <option>Veneers / Smile Makeover</option>
+                <option>Root Canal Treatment</option>
+                <option>Crowns & Bridges</option>
+                <option>Laser Dentistry / Gum Treatment</option>
+                <option>Braces</option>
+                <option>Wisdom Tooth Removal</option>
+                <option>Dental Tourism Inquiry</option>
+                <option>Implant Course Enrollment</option>
+                <option>General Checkup</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group"><label>Message</label><textarea placeholder="Any specific concerns or questions..."></textarea></div>
+            <button type="submit" class="btn-submit">📅 Send Appointment Request</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo">Xyz Dental<span> Clinic & Implant Center</span></span>
+        <p>17+ years of trusted dental care in Naranpura, Ahmedabad. Specializing in implants, cosmetic dentistry, and advanced oral surgery for local and international patients.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" aria-label="Facebook">f</a>
+          <a href="#" class="social-btn" aria-label="Instagram">📷</a>
+          <a href="#" class="social-btn" aria-label="YouTube">▶</a>
+          <a href="https://wa.me/919898212228" class="social-btn" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Dental Implants</a></li>
+          <li><a href="#">All-on-4 / All-on-6</a></li>
+          <li><a href="#">Clear Aligners</a></li>
+          <li><a href="#">Smile Makeover</a></li>
+          <li><a href="#">Laser Dentistry</a></li>
+          <li><a href="#">Root Canal Treatment</a></li>
+          <li><a href="#">Crowns & Bridges</a></li>
+          <li><a href="#">Dental Tourism</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Clinic</a></li>
+          <li><a href="#doctor">Dr. Xyzesh Patel</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#offers">Annual Plan ₹1199</a></li>
+          <li><a href="#">Implant Courses</a></li>
+          <li><a href="#faq">FAQs</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Clinic Hours</h4>
+        <div class="hours">
+          <div class="h-row"><strong>Mon – Sat</strong></div>
+          <div class="h-row">9:30 AM – 1:30 PM</div>
+          <div class="h-row">4:30 PM – 8:30 PM</div>
+          <div class="h-row" style="margin-top:8px"><strong>Sunday</strong></div>
+          <div class="h-row">Closed</div>
+        </div>
+        <div style="margin-top:20px">
+          <div class="h-row" style="margin-bottom:8px"><strong>Contact</strong></div>
+          <div class="h-row"><a href="tel:+919898212228" style="color:rgba(255,255,255,.6);text-decoration:none">+91 1231231234</a></div>
+          <div class="h-row"><a href="tel:+917940299909" style="color:rgba(255,255,255,.6);text-decoration:none">+91 3232323232</a></div>
+          <div class="h-row" style="margin-top:6px"><a href="mailto:Xyzdentalclinic@gmail.com" style="color:rgba(255,255,255,.6);text-decoration:none;font-size:12px">Xyzdentalclinic@gmail.com</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Xyz Dental Clinic & Implant Center. All rights reserved. | Naranpura, Ahmedabad – 380013</span>
+      <div style="display:flex;gap:16px">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/919898212228" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script>
+// Navbar scroll shadow
+window.addEventListener('scroll',()=>{
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>20);
+});
+
+// Fade in on scroll
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
+},{threshold:.12});
+document.querySelectorAll('.fade-in').forEach(el=>observer.observe(el));
+
+// FAQ accordion
+function toggleFaq(el){
+  const item=el.parentElement;
+  const ans=item.querySelector('.faq-answer');
+  const isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-answer').classList.remove('open')});
+  if(!isOpen){item.classList.add('open');ans.classList.add('open')}
+}
+
+// Our Forte tabs
+const forteData=[
+  {title:'Dental Implants',desc:'The gold standard for missing teeth. A titanium post is placed in the jawbone and topped with a natural-looking crown. We use world-leading brands for permanent, lifelong results.',list:['Straumann (Switzerland), Osstem (Korea), MIS (Israel)','Single tooth to full-mouth rehabilitation','3D CBCT guided surgery for precision','Flapless & minimally invasive options','Lifetime warranty on implant post'],price:'₹25,000',plabel:'per implant (single tooth)',us:'$3,000–5,000',au:'$5,000–7,000',ind:'₹25,000–45,000',save:'75%'},
+  {title:'All-on-4 / All-on-6',desc:'Full arch replacement with just 4 or 6 implants. Same-day teeth — walk in with missing teeth, walk out with a fixed smile. 98% success rate documented by leading studies.',list:['Same-day temporary fixed teeth','No bone grafting in most cases','Surgical phase same day as extractions','CAD/CAM ceramic bridge in 7–10 days','Both jaws possible in one visit'],price:'₹1,40,000',plabel:'per arch (surgical phase)',us:'$25,000–50,000',au:'$30,000–60,000',ind:'₹1,40,000–2,20,000',save:'85%'},
+  {title:'Clear Aligners',desc:'Invisible, removable aligners that straighten teeth without metal braces. 3D digital planning lets you see the end result before starting. Multiple brands for all budgets.',list:['Invisalign, ClearCorrect, Flash, Novoalign, Dentcare','3D intraoral scanning — no messy impressions','Removable — eat and brush normally','Virtually invisible — no one notices','Expert review by international consultants'],price:'₹45,000',plabel:'starting price (basic case)',us:'$4,000–8,000',au:'$5,000–9,000',ind:'₹45,000–1,20,000',save:'80%'},
+  {title:'Veneers',desc:'Ultra-thin ceramic shells bonded to the front surface of teeth for a flawless smile. Ideal for stains, chips, gaps, and uneven teeth. Natural appearance guaranteed.',list:['Emax Cad, Cerec, Procera, Empress ceramics','Computer-aided smile design preview','Minimal tooth preparation','Results in just 5–7 days','Stain-resistant, natural-looking finish'],price:'₹10,000',plabel:'per tooth (Emax Cad veneer)',us:'$1,000–2,000',au:'$1,200–2,500',ind:'₹10,000–18,000',save:'90%'},
+  {title:'Laser Dentistry',desc:'Painless, minimally invasive laser treatment for gum disease, cavities, whitening and soft tissue surgery. Faster healing, less bleeding, no drill sound.',list:['LANAP protocol — no scalpel, no stitches','Diode laser: frenectomy, gingivectomy, abscess','Laser teeth whitening in 1 hour','Cavity removal without drilling discomfort','Post-treatment recovery in hours, not days'],price:'₹3,500',plabel:'starting (gum laser therapy)',us:'$1,500–3,000',au:'$1,200–2,500',ind:'₹3,500–15,000',save:'80%'},
+];
+function showForte(idx,btn){
+  document.querySelectorAll('.forte-tab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  const d=forteData[idx];
+  document.getElementById('forte-title').textContent=d.title;
+  document.getElementById('forte-desc').textContent=d.desc;
+  const list=document.getElementById('forte-list');
+  list.innerHTML=d.list.map(i=>`<li>${i}</li>`).join('');
+  document.getElementById('forte-price').innerHTML=d.price;
+  document.getElementById('forte-plabel').textContent=d.plabel;
+  document.getElementById('us-price').textContent=d.us;
+  document.getElementById('au-price').textContent=d.au;
+  document.getElementById('in-price').textContent=d.ind;
+  document.getElementById('forte-saving').textContent=d.save;
+}
+
+// Form submit
+function submitForm(e){
+  e.preventDefault();
+  const btn=e.target.querySelector('.btn-submit');
+  btn.textContent='✅ Request Sent! We\'ll call you soon.';
+  btn.style.background='#15803d';
+  btn.disabled=true;
+}
+</script>
+</body>
+</html>
